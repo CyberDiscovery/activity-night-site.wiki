@@ -31,7 +31,7 @@ Make sure to subscribe to everything:
 
 Most of the TTT textures and maps are from Counter Strike: Source. If you do own Counter Strike: Source, make sure it's installed and activated by clicking the 🎮 in the bottom right and ensuring Counter Strike: Source is ticked.
 
-### Steap 3.b: If you don't own Counter Strike: Source
+### Step 3.b: If you don't own Counter Strike: Source
 
 There is a way in which you can load the assets packaged with Counter Strike: Source without having to own the game, although it requires a bit more work than ticking a box, *unless you want to play like this*:
 
@@ -45,7 +45,7 @@ Pick a directory to download to, and then run
 `force_install_dir <path you chose>`
 to set the download path.
 
-Finally, we can download the Counter Strike Source Dedicated Server by running
+Then, we can download the Counter Strike Source Dedicated Server by running
 `app_update 232330`. 
 The download is around 2GB, so if you have a limited data allowance you should keep it in mind.
 Once the download is complete, the folder you chose should have a few folders, alongside an executable and text file.
