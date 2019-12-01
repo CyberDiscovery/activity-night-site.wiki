@@ -19,7 +19,7 @@ Run MultiMC.
 
 ![](images/minecraft-1.png)
 
-Select whichever Java install it finds and change RAM to at least 6144mb for optimal performance, although less will work. Don't assign more RAM than your computer has.
+Select whichever Java install it finds and change RAM to at least 3072mb for optimal performance, although less will work. Don't assign more RAM than your computer has.
 
 ![](images/minecraft-2.png)
 
