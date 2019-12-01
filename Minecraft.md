@@ -35,7 +35,7 @@ Select FTB Ultimate Reloaded.
 
 ![](images/minecraft-6.png)
 
-Download and add [this](https://storage.cyberdiscoverycommunity.uk/OptiFine_1.12.2_HD_U_F4.jar) file.
+Download and add [this](https://storage.cyberdiscoverycommunity.uk/OptiFine_1.12.2_HD_U_F4_MOD.jar) file.
 
 ![](images/minecraft-7.png)
 
