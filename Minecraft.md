@@ -42,3 +42,5 @@ Download and add [this](https://storage.cyberdiscoverycommunity.uk/OptiFine_1.12
 Launch!
 
 Connect to `minecraft.cyberdiscoverycommunity.uk` and get playing!
+
+Seed: 4321631384353030930
