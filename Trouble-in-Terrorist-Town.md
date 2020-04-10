@@ -1,5 +1,7 @@
 # Trouble in Terrorist Town
 
+![](https://user-images.githubusercontent.com/3729048/63304552-4ef7cd80-c2db-11e9-98ed-07f9ed112edb.png)
+
 ## What is it?
 
 Well, to quote the official description:
