@@ -62,6 +62,6 @@ Finally, we can then copy over the contents of that file into the Addon folder w
 
 To join the server, connect to ttt.cyberdiscoverycommunity.uk using password `JamesLyne` in game, via Steam, or use the link shared in Discord closer to the time!
 
-You can join the server by pressing the backtick key `` ` `` (to the left of 1) to open the developer console, and typing `connect ttt.cyberdiscoverycommunity.uk; password JamesLyne`
+You can join the server by pressing the backtick key `` ` `` (to the left of 1) to open the developer console, and typing `connect gmod.cyberdiscoverycommunity.uk; password JamesLyne`
 
 The usual Discord server rules apply with the added note that you must stop talking if killed (even if mid-sentence).
